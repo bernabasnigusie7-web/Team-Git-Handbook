@@ -9,3 +9,6 @@ Constructive code reviews and respectful collaboration keep engineering standard
 ## Example Commands
 - `git status`
 - `git log --oneline --graph --all`
+
+## Key Takeaway
+Professional integrity means treating every code review, release, and user-facing decision as a public responsibility.
