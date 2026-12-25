@@ -14,3 +14,6 @@ Engineers must evaluate these impacts throughout design, testing, and deployment
 - `git status
 - `git add docs/basic-commands.md
 - `git commit -m "message"
+
+## Key Takeaway
+Responsible software engineering balances technical excellence with economic, societal, and environmental safety.
