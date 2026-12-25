@@ -1,2 +1,2 @@
 # team-git-handbook
-team-git-handbook
+Bernabas Nigusie 
