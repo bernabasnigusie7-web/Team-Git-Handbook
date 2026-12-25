@@ -1,2 +1,2 @@
 # team-git-handbook
-Bernabas Nigusie 
+Desta Fikadu
