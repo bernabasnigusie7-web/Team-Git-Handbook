@@ -11,6 +11,6 @@ Environmental safety encourages energy-efficient code, responsible hardware use,
 Engineers must evaluate these impacts throughout design, testing, and deployment to build trustworthy technology.
 
 ## Example Commands
-- `git status`
-- `git add docs/basic-commands.md`
-- `git commit -m "message"`
+- `git status
+- `git add docs/basic-commands.md
+- `git commit -m "message"
