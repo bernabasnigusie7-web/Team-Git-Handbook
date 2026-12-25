@@ -8,3 +8,5 @@ Understanding certification and licensing keeps teams legally compliant and upho
 ​Example Commands
 ​git remote -v
 ​git fetch origin
+Key Takeaway
+Clear licensing and recognized certifications protect both software creators and the people who rely on their work.
